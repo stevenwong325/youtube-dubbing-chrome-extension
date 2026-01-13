@@ -1,0 +1,21 @@
+/* styles.css - 內容腳本的樣式 */
+
+#dubbing-indicator {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* 確保指示器在YouTube界面上方顯示 */
+#dubbing-indicator {
+  z-index: 999999 !important;
+}

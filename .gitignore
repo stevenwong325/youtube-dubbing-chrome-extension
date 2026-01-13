@@ -1,0 +1,8 @@
+.venv/
+.env
+credential.json
+.DS_Store
+.vscode/
+__pycache__/
+audio_cache/
+translated_script.txt
